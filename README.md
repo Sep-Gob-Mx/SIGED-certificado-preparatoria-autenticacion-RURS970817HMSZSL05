@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-RURS970817HMSZSL05
+RURS970817HMSZSL05
